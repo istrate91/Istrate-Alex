@@ -1,0 +1,5 @@
+ #we ignore all 
+ output/
+ build/
+ dist/
+ bin/
