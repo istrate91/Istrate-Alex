@@ -11,6 +11,7 @@ int guess,attempts = 10;
 cout<<"Welcome to Guess the Number Game!"<<endl;
 cout<<"Guess a number between 0 and 100. You have "<<attempts<<" attempts."<<endl;
 while(attempts > 0){
+    cout<<"Attempts left"<<"   "<<attempts<<endl;
     cout<<"Enter your guess: ";
     cin>>guess;
     attempts--;
