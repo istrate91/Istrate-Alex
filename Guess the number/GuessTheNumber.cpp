@@ -8,11 +8,11 @@ int main(){
 srand(time(0));
 int Randomnumber = rand() % 101;
 int guess,attempts = 10;
-cout<<"Welcome to Guess the Number Game!"<<endl;
-cout<<"Guess a number between 0 and 100. You have "<<attempts<<" attempts."<<endl;
+   cout<<"Welcome to Guess the Number Game!"<<endl;
+    cout<<"Guess a number between 0 and 100. You have "<<attempts<<" attempts."<<endl;
 while(attempts > 0){
-    cout<<"Attempts left"<<"   "<<attempts<<endl;
-    cout<<"Enter your guess: ";
+       cout<<"Attempts left"<<"   "<<attempts<<endl;
+       cout<<"Enter your guess: ";
     cin>>guess;
     attempts--;
     if(guess > Randomnumber){
@@ -27,7 +27,7 @@ while(attempts > 0){
     }
 }
 if(attempts == 0){
-    cout<<"Sorry, you've run out of attempts. The number was "<<Randomnumber<<"."<<endl;
+        cout<<"Sorry You lost , you've run out of attempts. The number was "<<Randomnumber<<"."<<endl;
 }
 return 0;
 }
